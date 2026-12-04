@@ -10,7 +10,8 @@
     "postinstall": "prisma generate",
     "seed:admin": "tsx prisma/seedAdmin.ts",
     "backfill:examples": "tsx prisma/backfillExamples.ts",
-    "backfill:translations": "tsx prisma/backfillTranslations.ts"
+    "backfill:translations": "tsx prisma/backfillTranslations.ts",
+    "add:verbs": "tsx prisma/addMissingVerbs.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "^7.10.1",

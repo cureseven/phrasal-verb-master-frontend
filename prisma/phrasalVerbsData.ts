@@ -921,4 +921,300 @@ export const phrasalVerbsData: PhrasalVerbSeed[] = [
     { en: 'The detective zeroed in on the main suspect.', ja: '探偵は主要な容疑者に狙いを定めた。' },
     { en: "Let's zero in on what really matters here.", ja: 'ここで本当に重要なことに集中しましょう。' },
   ] },
+  // 2026-12-04 追加: Notion の transcript（キュアちゃんの英会話の録音）に出てきた句動詞
+  { verb: 'bring', particle: 'in', meaningJa: '（人を）招き入れる、導入する、（収入を）もたらす', examples: [
+    { en: 'The company brought in an expert to fix the problem.', ja: '会社は問題を解決するために専門家を招き入れた。' },
+    { en: 'The school plans to bring in a new uniform next year.', ja: '学校は来年、新しい制服を導入する予定だ。' },
+    { en: 'Her side job brings in about 500 dollars a month.', ja: '彼女の副業は月に約500ドルの収入をもたらす。' },
+  ] },
+  { verb: 'abide', particle: 'by', meaningJa: '（規則・法律に）従う、（約束を）守る', examples: [
+    { en: 'All players must abide by the rules of the game.', ja: '全ての選手は試合のルールに従わなければならない。' },
+    { en: 'Visitors are expected to abide by local laws.', ja: '訪問者は現地の法律に従うことが求められている。' },
+    { en: 'He always abides by the promises he makes.', ja: '彼は自分がした約束をいつも守る。' },
+  ] },
+  { verb: 'put', particle: 'in', meaningJa: '（時間・努力を）注ぎ込む、取り付ける、（申請などを）出す', examples: [
+    { en: 'She put in a lot of hours to finish the report.', ja: '彼女は報告書を仕上げるために多くの時間を注ぎ込んだ。' },
+    { en: 'We had a new air conditioner put in last week.', ja: '先週、新しいエアコンを取り付けてもらった。' },
+    { en: 'He put in a request for two days off.', ja: '彼は2日間の休暇申請を出した。' },
+  ] },
+  { verb: 'get', particle: 'back to', meaningJa: '（人に）折り返し連絡する、（元の話題・作業に）戻る', examples: [
+    { en: "I'll get back to you with an answer by Friday.", ja: '金曜日までに折り返しお返事します。' },
+    { en: 'Sorry, can I get back to you later today?', ja: 'すみません、今日あとで折り返し連絡してもいいですか？' },
+    { en: "Let's get back to the main topic of the meeting.", ja: '会議の本題に戻りましょう。' },
+  ] },
+  { verb: 'break', particle: 'into', meaningJa: '押し入る、急に〜し出す、（業界に）進出する', examples: [
+    { en: "Someone broke into our neighbor's house last night.", ja: '昨夜、誰かが隣の家に押し入った。' },
+    { en: 'The children broke into laughter at the funny clown.', ja: '子どもたちはおかしなピエロを見て急に笑い出した。' },
+    { en: 'She worked hard to break into the music industry.', ja: '彼女は音楽業界に進出するために懸命に努力した。' },
+  ] },
+  { verb: 'cover', particle: 'up', meaningJa: '覆い隠す、（失敗・不正を）隠蔽する', examples: [
+    { en: 'She covered up her face with her hands.', ja: '彼女は両手で顔を覆い隠した。' },
+    { en: 'He tried to cover up the scratch on his car.', ja: '彼は車の傷を覆い隠そうとした。' },
+    { en: 'The company tried to cover up the mistake.', ja: '会社はそのミスを隠蔽しようとした。' },
+  ] },
+  { verb: 'go', particle: 'for', meaningJa: '〜を選ぶ、〜を目指す、〜に当てはまる', examples: [
+    { en: "I think I'll go for the chicken salad.", ja: 'チキンサラダにしようと思います。' },
+    { en: 'If you really want the job, just go for it.', ja: '本当にその仕事がしたいなら、思い切って挑戦しなよ。' },
+    { en: 'The same rule goes for everyone in this office.', ja: '同じルールがこのオフィスの全員に当てはまる。' },
+  ] },
+  { verb: 'live', particle: 'off', meaningJa: '（他人・制度に）頼って暮らす、〜を食べて生きる', examples: [
+    { en: "He's still living off his parents at thirty.", ja: '彼は30歳になってもまだ親に頼って暮らしている。' },
+    { en: 'Some people live off government benefits for years.', ja: '何年も政府の給付金に頼って暮らす人もいる。' },
+    { en: 'During exams, I basically lived off instant noodles.', ja: '試験期間中は、ほぼインスタントラーメンだけで生きていた。' },
+  ] },
+  { verb: 'team', particle: 'up with', meaningJa: '（人と）組む、（企業などと）提携する', examples: [
+    { en: 'I teamed up with a classmate for the science project.', ja: '理科の課題でクラスメートとチームを組んだ。' },
+    { en: "Why don't you team up with Ken on this task?", ja: 'この仕事はケンと組んでやったらどう？' },
+    { en: 'The café teamed up with a local bakery to sell bread.', ja: 'そのカフェは地元のパン屋と提携してパンを販売した。' },
+  ] },
+  { verb: 'carry', particle: 'around', meaningJa: '持ち歩く、（感情などを）抱え続ける', examples: [
+    { en: 'I always carry around a small umbrella in my bag.', ja: 'いつもカバンに小さな傘を入れて持ち歩いている。' },
+    { en: 'She carries her phone around everywhere she goes.', ja: '彼女はどこへ行くにも携帯電話を持ち歩いている。' },
+    { en: 'He still carries around guilt about that old mistake.', ja: '彼はあの昔の失敗への罪悪感を今も抱え続けている。' },
+  ] },
+  { verb: 'get', particle: 'ahead of', meaningJa: '先手を打つ、〜を追い越す、（oneselfを伴って）先走る', examples: [
+    { en: 'We need to get ahead of the problem before it grows.', ja: '問題が大きくなる前に先手を打つ必要がある。' },
+    { en: 'She got ahead of the other runners in the last lap.', ja: '彼女は最終周で他の走者を追い越した。' },
+    { en: "Let's not get ahead of ourselves; we haven't won yet.", ja: '先走るのはやめよう。まだ勝ったわけじゃない。' },
+  ] },
+  { verb: 'hand', particle: 'out', meaningJa: '配る、手渡す、（助言・罰などを）与える', examples: [
+    { en: 'The teacher handed out the test papers to the class.', ja: '先生はクラスにテスト用紙を配った。' },
+    { en: 'The receptionist handed out name tags as people arrived.', ja: '受付係は到着した人に名札を手渡した。' },
+    { en: 'My grandpa loves handing out advice to everyone he meets.', ja: '祖父は会う人みんなにアドバイスをするのが大好きだ。' },
+  ] },
+  { verb: 'mix', particle: 'up', meaningJa: 'ごちゃ混ぜにする、混同する', examples: [
+    { en: "Don't mix up the clean and dirty laundry.", ja: 'きれいな洗濯物と汚れた洗濯物をごちゃ混ぜにしないで。' },
+    { en: 'Someone mixed up all the files on my desk.', ja: '誰かが私の机の上の書類を全部ごちゃごちゃにした。' },
+    { en: 'I always mix up the names of the twins.', ja: '私はいつも双子の名前を混同してしまう。' },
+  ] },
+  { verb: 'plan', particle: 'out', meaningJa: '前もって細かく計画する、（配置などを）設計する', examples: [
+    { en: 'We planned out every day of our trip to Kyoto.', ja: '京都旅行の毎日の予定を前もって細かく計画した。' },
+    { en: 'She likes to plan out her meals for the week.', ja: '彼女は一週間の食事を前もって計画するのが好きだ。' },
+    { en: "Let's plan out the layout of the new garden.", ja: '新しい庭の配置を設計しよう。' },
+  ] },
+  { verb: 'put', particle: 'together', meaningJa: 'まとめる、組み立てる、（チームなどを）編成する', examples: [
+    { en: 'Can you put together a short report by Monday?', ja: '月曜日までに短い報告書をまとめてもらえますか？' },
+    { en: 'It took me two hours to put together this bookshelf.', ja: 'この本棚を組み立てるのに2時間かかった。' },
+    { en: 'She put together a great team for the project.', ja: '彼女はそのプロジェクトのために素晴らしいチームを編成した。' },
+  ] },
+  { verb: 'rent', particle: 'out', meaningJa: '賃貸に出す、（有料で）貸し出す', examples: [
+    { en: 'We rented out our apartment while we lived abroad.', ja: '海外に住んでいる間、アパートを賃貸に出した。' },
+    { en: 'They rent out their spare room to students.', ja: '彼らは空いている部屋を学生に貸している。' },
+    { en: 'The shop rents out bikes by the hour.', ja: 'その店は自転車を時間単位で貸し出している。' },
+  ] },
+  { verb: 'speak', particle: 'out', meaningJa: '公然と意見を言う、大きな声で話す', examples: [
+    { en: 'More people are speaking out against unfair working conditions.', ja: '不公平な労働条件に反対の声を上げる人が増えている。' },
+    { en: 'She was brave enough to speak out at the meeting.', ja: '彼女は勇気を出して会議ではっきり意見を言った。' },
+    { en: 'Please speak out so everyone at the back can hear.', ja: '後ろの人にも聞こえるように大きな声で話してください。' },
+  ] },
+  { verb: 'start', particle: 'out', meaningJa: '（仕事などを）始めたばかりである、（〜として）始まる、出発する', examples: [
+    { en: "She's just starting out as a graphic designer.", ja: '彼女はグラフィックデザイナーとして駆け出しだ。' },
+    { en: 'The company started out as a small family shop.', ja: 'その会社は小さな家族経営の店として始まった。' },
+    { en: 'We started out early to avoid the traffic.', ja: '渋滞を避けるために早めに出発した。' },
+  ] },
+  { verb: 'think', particle: 'back', meaningJa: '（過去を）振り返る、思い返す', examples: [
+    { en: 'When I think back on my school days, I smile.', ja: '学生時代を振り返ると、思わず笑顔になる。' },
+    { en: 'Think back to the last time you felt truly relaxed.', ja: '最後に心からくつろいだ時のことを思い返してみて。' },
+    { en: 'Thinking back, I should have taken that job offer.', ja: '今思い返すと、あの仕事の誘いを受けるべきだった。' },
+  ] },
+  { verb: 'wander', particle: 'around', meaningJa: 'うろつく、歩き回る、ぶらぶらする', examples: [
+    { en: 'A lost dog was wandering around the parking lot.', ja: '迷い犬が駐車場をうろついていた。' },
+    { en: 'We wandered around the old town for hours.', ja: '私たちは何時間も旧市街を歩き回った。' },
+    { en: 'I like to wander around bookstores on weekends.', ja: '週末に本屋をぶらぶらするのが好きだ。' },
+  ] },
+  { verb: 'go', particle: 'away', meaningJa: '（痛みなどが）消える、立ち去る', examples: [
+    { en: 'My headache finally went away after I took a nap.', ja: '昼寝をしたら、頭痛がようやく治まった。' },
+    { en: "The bad smell in the kitchen just won't go away.", ja: '台所の嫌なにおいがなかなか消えない。' },
+    { en: 'Please go away and let me finish my work.', ja: 'あっちへ行って、仕事を終わらせてちょうだい。' },
+  ] },
+  { verb: 'kick', particle: 'out', meaningJa: '追い出す、（地位から）解任する', examples: [
+    { en: 'The landlord kicked them out for not paying rent.', ja: '家主は家賃を払わなかった彼らを追い出した。' },
+    { en: 'He was kicked out of the club for breaking the rules.', ja: '彼は規則を破ってクラブから追い出された。' },
+    { en: 'The board kicked the CEO out after the scandal.', ja: '不祥事の後、取締役会はCEOを解任した。' },
+  ] },
+  { verb: 'lay', particle: 'off', meaningJa: '（人員削減で）解雇する、（〜を）控える', examples: [
+    { en: 'The factory laid off 200 workers last month.', ja: 'その工場は先月200人の従業員を解雇した。' },
+    { en: 'Many companies are laying off staff to cut costs.', ja: '多くの企業がコスト削減のために人員を解雇している。' },
+    { en: 'You should lay off sweets for a while.', ja: 'しばらく甘いものを控えたほうがいいよ。' },
+  ] },
+  { verb: 'turn', particle: 'into', meaningJa: '〜に変わる、〜に変える', examples: [
+    { en: 'The caterpillar turned into a beautiful butterfly.', ja: '毛虫は美しい蝶に変わった。' },
+    { en: 'Our quick chat turned into a long discussion.', ja: 'ちょっとした雑談が長い議論になった。' },
+    { en: 'They turned the old garage into a cozy studio.', ja: '彼らは古いガレージを居心地のいいスタジオに変えた。' },
+  ] },
+  { verb: 'buy', particle: 'up', meaningJa: '買い占める、買収する', examples: [
+    { en: 'People bought up all the bottled water before the storm.', ja: '嵐の前に人々はペットボトルの水を買い占めた。' },
+    { en: 'Investors bought up most of the land near the new station.', ja: '投資家たちは新しい駅の近くの土地をほとんど買い占めた。' },
+    { en: 'A big company is buying up small local shops.', ja: '大企業が地元の小さな店を次々と買収している。' },
+  ] },
+  { verb: 'get', particle: 'away with', meaningJa: '（悪事を）まんまとやってのける、持ち逃げする、（軽い罰で）済む', examples: [
+    { en: 'He cheated on the test and got away with it.', ja: '彼はテストでカンニングをしたが、ばれずに済んだ。' },
+    { en: 'The thieves got away with thousands of dollars in cash.', ja: '泥棒たちは何千ドルもの現金を持ち逃げした。' },
+    { en: 'She got away with just a warning for speeding.', ja: '彼女はスピード違反を警告だけで済ませてもらえた。' },
+  ] },
+  { verb: 'let', particle: 'on', meaningJa: '（秘密などを）漏らす、（気持ちを）表に出す', examples: [
+    { en: "Don't let on that we're planning a surprise party.", ja: 'サプライズパーティーを計画していることは悟られないようにしてね。' },
+    { en: "She knew the answer but didn't let on.", ja: '彼女は答えを知っていたが、そぶりも見せなかった。' },
+    { en: "He was nervous, but he didn't let on to anyone.", ja: '彼は緊張していたが、誰にもそれを表に出さなかった。' },
+  ] },
+  { verb: 'look', particle: 'down on', meaningJa: '見下す、ばかにする', examples: [
+    { en: "Don't look down on people because of their jobs.", ja: '職業で人を見下してはいけない。' },
+    { en: 'She felt the other parents looked down on her.', ja: '彼女はほかの親たちに見下されていると感じた。' },
+    { en: 'He never looks down on beginners at the gym.', ja: '彼はジムで初心者をばかにすることは決してない。' },
+  ] },
+  { verb: 'be', particle: 'up to', meaningJa: '（よからぬことを）企んでいる、〜次第である、〜をしている', examples: [
+    { en: 'The kids are too quiet. They must be up to something.', ja: '子どもたちが静かすぎる。何か企んでいるに違いない。' },
+    { en: 'Where we eat tonight is up to you.', ja: '今夜どこで食べるかはあなた次第だよ。' },
+    { en: 'What have you been up to lately?', ja: '最近は何をしていたの？' },
+  ] },
+  { verb: 'check', particle: 'on', meaningJa: '（様子を）見に行く、（事実などを）確認する', examples: [
+    { en: "I'll check on the baby before I go to bed.", ja: '寝る前に赤ちゃんの様子を見てくるね。' },
+    { en: 'Could you check on the status of my order?', ja: '注文の状況を確認していただけますか？' },
+    { en: 'The nurse checks on each patient every two hours.', ja: '看護師は2時間ごとに各患者の様子を確認する。' },
+  ] },
+  { verb: 'go', particle: 'after', meaningJa: '（目標などを）追い求める、追いかける', examples: [
+    { en: 'You should go after your dream of becoming a chef.', ja: 'シェフになるという夢を追い求めるべきだよ。' },
+    { en: 'She decided to go after a promotion this year.', ja: '彼女は今年、昇進を目指すことにした。' },
+    { en: 'The police officer went after the thief on foot.', ja: '警察官は走って泥棒を追いかけた。' },
+  ] },
+  { verb: 'keep', particle: 'up with', meaningJa: '（変化などに）遅れずについていく、（情報などを）把握し続ける', examples: [
+    { en: "It's hard to keep up with changes in technology.", ja: '技術の変化についていくのは大変だ。' },
+    { en: 'I walked faster to keep up with my friends.', ja: '友達に遅れないように、私は速足で歩いた。' },
+    { en: 'She reads the news daily to keep up with world events.', ja: '彼女は世界の出来事を把握するため、毎日ニュースを読む。' },
+  ] },
+  { verb: 'move', particle: 'out', meaningJa: '引っ越して出ていく、（人を）移動させる、立ち退かせる', examples: [
+    { en: 'My sister moved out when she started college.', ja: '姉は大学に入ると家を出て一人暮らしを始めた。' },
+    { en: 'The police moved the crowd out of the square.', ja: '警察は群衆を広場から移動させた。' },
+    { en: 'The landlord wants to move all the tenants out by June.', ja: '家主は6月までに入居者全員を立ち退かせたいと考えている。' },
+  ] },
+  { verb: 'push', particle: 'back', meaningJa: '反発する、押し返す、延期する', examples: [
+    { en: 'Employees pushed back against the new dress code.', ja: '従業員たちは新しい服装規定に反発した。' },
+    { en: 'When he shoved me, I pushed back.', ja: '彼に押されたので、私も押し返した。' },
+    { en: 'The meeting has been pushed back to next Friday.', ja: '会議は来週の金曜日に延期された。' },
+  ] },
+  { verb: 'put', particle: 'up with', meaningJa: '我慢する、容認する', examples: [
+    { en: "I can't put up with this noise any longer.", ja: 'この騒音にはもう我慢できない。' },
+    { en: 'She puts up with a long commute every day.', ja: '彼女は毎日長い通勤に耐えている。' },
+    { en: "Our teacher won't put up with rude behavior in class.", ja: '先生は授業中の失礼な態度を許さない。' },
+  ] },
+  { verb: 'root', particle: 'for', meaningJa: '（チーム・人を）応援する', examples: [
+    { en: 'Which team are you rooting for tonight?', ja: '今夜はどのチームを応援しているの？' },
+    { en: "We're all rooting for you in the final exam.", ja: '期末試験、みんなで応援しているよ。' },
+    { en: 'The whole town rooted for the local high school team.', ja: '町中が地元の高校チームを応援した。' },
+  ] },
+  { verb: 'stand', particle: 'up for', meaningJa: '〜のために立ち上がる、〜をかばう', examples: [
+    { en: 'You have to stand up for what you believe in.', ja: '自分が信じることのために立ち上がらなければならない。' },
+    { en: 'Workers stood up for their right to fair pay.', ja: '労働者たちは公正な賃金を得る権利のために立ち上がった。' },
+    { en: 'Thanks for standing up for me in the meeting.', ja: '会議で私をかばってくれてありがとう。' },
+  ] },
+  { verb: 'stick', particle: 'together', meaningJa: '団結する、（仲間同士で）一緒に行動する、くっつく', examples: [
+    { en: 'Families should stick together in hard times.', ja: '家族はつらい時こそ団結するべきだ。' },
+    { en: "Let's stick together so nobody gets lost.", ja: '誰もはぐれないように、みんなで固まって行動しよう。' },
+    { en: 'The pages stuck together because they got wet.', ja: 'ページが濡れてくっついてしまった。' },
+  ] },
+  { verb: 'track', particle: 'down', meaningJa: '突き止める、探し出す', examples: [
+    { en: 'The police finally tracked down the stolen car.', ja: '警察はついに盗難車の行方を突き止めた。' },
+    { en: 'It took weeks to track down the source of the leak.', ja: '水漏れの原因を突き止めるのに何週間もかかった。' },
+    { en: 'I tracked down an old friend on social media.', ja: 'SNSで昔の友人を探し出した。' },
+  ] },
+  { verb: 'snap', particle: 'in', meaningJa: 'パチッとはまる、パチッとはめ込む', examples: [
+    { en: 'The battery cover snaps in easily with one push.', ja: '電池のふたは一押しで簡単にパチッとはまる。' },
+    { en: 'Snap the new filter in until you hear a click.', ja: 'カチッと音がするまで新しいフィルターをはめ込んでください。' },
+    { en: 'These plastic parts just snap in without any tools.', ja: 'これらのプラスチック部品は工具なしでパチッとはめ込める。' },
+  ] },
+  { verb: 'reach', particle: 'for', meaningJa: '手を伸ばす、（目標を）目指す', examples: [
+    { en: 'He reached for the remote and turned on the TV.', ja: '彼はリモコンに手を伸ばしてテレビをつけた。' },
+    { en: "When I'm stressed, I always reach for chocolate.", ja: 'ストレスがたまると、私はいつもチョコレートに手が伸びる。' },
+    { en: "Don't be afraid to reach for your dreams.", ja: '夢を目指すことを恐れないで。' },
+  ] },
+  { verb: 'pick', particle: 'up on', meaningJa: '（異変などに）気づく、（話題を）取り上げる', examples: [
+    { en: 'She quickly picked up on the tension in the room.', ja: '彼女は部屋の張りつめた空気にすぐ気づいた。' },
+    { en: 'Kids pick up on more than we think.', ja: '子どもは私たちが思うより多くのことに気づいている。' },
+    { en: "I'd like to pick up on what you said earlier.", ja: '先ほどおっしゃったことを取り上げたいと思います。' },
+  ] },
+  { verb: 'account', particle: 'for', meaningJa: '説明する、考慮に入れる、（割合を）占める', examples: [
+    { en: 'How do you account for the missing money?', ja: 'なくなったお金をどう説明するのですか？' },
+    { en: 'We need to account for traffic when we plan the trip.', ja: '旅行を計画するときは渋滞も考慮に入れる必要がある。' },
+    { en: 'Young people account for half of our customers.', ja: '若者が当店の客の半分を占めている。' },
+  ] },
+  { verb: 'beat', particle: 'up', meaningJa: '（人を）殴りつける、（自分を）責める', examples: [
+    { en: 'The bully threatened to beat him up after school.', ja: 'いじめっ子は放課後に彼を殴ると脅した。' },
+    { en: 'He got beaten up on his way home last night.', ja: '彼は昨夜、帰宅途中に暴行された。' },
+    { en: "Don't beat yourself up over one small mistake.", ja: '一つの小さなミスでそんなに自分を責めないで。' },
+  ] },
+  { verb: 'come', particle: 'over', meaningJa: '（家などに）来る、（遠くから）やって来る・移ってくる', examples: [
+    { en: "Why don't you come over for dinner tonight?", ja: '今夜、夕食を食べにうちに来ない？' },
+    { en: 'My grandparents came over from Italy in the 1960s.', ja: '祖父母は1960年代にイタリアから移ってきた。' },
+    { en: 'Many players came over from Europe to join the league.', ja: '多くの選手がそのリーグに加わるためにヨーロッパからやって来た。' },
+  ] },
+  { verb: 'get', particle: 'together', meaningJa: '集まる、打ち合わせる', examples: [
+    { en: "Let's get together for coffee next week.", ja: '来週集まってコーヒーでも飲もう。' },
+    { en: 'The whole family gets together every New Year.', ja: '毎年お正月には家族全員が集まる。' },
+    { en: 'We should get together to discuss the project plan.', ja: 'プロジェクトの計画について打ち合わせをしたほうがいい。' },
+  ] },
+  { verb: 'lie', particle: 'down', meaningJa: '横になる', examples: [
+    { en: 'I feel dizzy, so I need to lie down.', ja: 'めまいがするので、横にならないと。' },
+    { en: 'She lay down on the sofa and fell asleep.', ja: '彼女はソファに横になって眠ってしまった。' },
+    { en: "Why don't you lie down for a while after lunch?", ja: 'お昼のあと、少し横になったらどう？' },
+  ] },
+  { verb: 'round', particle: 'up', meaningJa: '一斉に集める・検挙する、（数を）切り上げる', examples: [
+    { en: 'The teacher rounded up the kids for the group photo.', ja: '先生は集合写真のために子どもたちを集めた。' },
+    { en: 'Police rounded up several suspects after the robbery.', ja: '強盗事件のあと、警察は数人の容疑者を一斉検挙した。' },
+    { en: 'Just round up the total to the nearest dollar.', ja: '合計は1ドル単位に切り上げてください。' },
+  ] },
+  { verb: 'bump', particle: 'into', meaningJa: '（人や物に）ぶつかる、偶然出会う', examples: [
+    { en: 'I bumped into the door because I was looking at my phone.', ja: 'スマホを見ていたのでドアにぶつかった。' },
+    { en: "Sorry, I didn't mean to bump into you.", ja: 'すみません、ぶつかるつもりはなかったんです。' },
+    { en: 'I bumped into an old friend at the supermarket.', ja: 'スーパーで昔の友達に偶然会った。' },
+  ] },
+  { verb: 'fit', particle: 'into', meaningJa: '（集団・環境に）なじむ、（中に）収まる', examples: [
+    { en: 'It took him a few months to fit into the new team.', ja: '彼が新しいチームになじむのに数か月かかった。' },
+    { en: "She worried she wouldn't fit into her new school.", ja: '彼女は新しい学校になじめないのではと心配した。' },
+    { en: 'All my clothes fit into one small suitcase.', ja: '私の服は全部小さなスーツケース一つに収まる。' },
+  ] },
+  { verb: 'go', particle: 'ahead', meaningJa: '（ためらわずに）進める・始める、先に行く', examples: [
+    { en: 'If you have a question, go ahead and ask.', ja: '質問があれば、遠慮なくどうぞ。' },
+    { en: 'The concert will go ahead despite the rain.', ja: 'コンサートは雨でも予定通り行われる。' },
+    { en: "You go ahead, and I'll catch up with you later.", ja: '先に行って、あとで追いつくから。' },
+  ] },
+  { verb: 'look', particle: 'around', meaningJa: '（ざっと）見て回る・少し触ってみる、見回す', examples: [
+    { en: 'We spent the afternoon looking around the old town.', ja: '私たちは午後、旧市街を見て回って過ごした。' },
+    { en: 'I downloaded the app and looked around for a bit.', ja: 'そのアプリをダウンロードして少し触ってみた。' },
+    { en: "She looked around the room but couldn't find her keys.", ja: '彼女は部屋を見回したが、鍵は見つからなかった。' },
+  ] },
+  { verb: 'pass', particle: 'off', meaningJa: '（偽物を）本物として通用させる、（〜のふりをして）ごまかす', examples: [
+    { en: 'He tried to pass off the fake watch as a real one.', ja: '彼は偽物の時計を本物として通そうとした。' },
+    { en: "She passed off her friend's idea as her own.", ja: '彼女は友人のアイデアを自分のものとして通した。' },
+    { en: 'He passed off his nervousness as a joke.', ja: '彼は緊張を冗談でごまかした。' },
+  ] },
+  { verb: 'put', particle: 'aside', meaningJa: '（話題などを）脇に置く、（お金などを）取っておく', examples: [
+    { en: "Let's put aside our differences and work together.", ja: '意見の違いはいったん脇に置いて、協力しよう。' },
+    { en: 'Putting that issue aside, the plan looks good.', ja: 'その問題はいったん置いておくと、計画は良さそうだ。' },
+    { en: 'I put aside a little money every month for travel.', ja: '私は旅行のために毎月少しずつお金を取っておいている。' },
+  ] },
+  { verb: 'read', particle: 'into', meaningJa: '深読みする、（物事を）掘り下げて調べる', examples: [
+    { en: "Don't read too much into his short reply.", ja: '彼の短い返信を深読みしすぎないで。' },
+    { en: 'I read into the topic before writing my report.', ja: 'レポートを書く前にそのテーマを掘り下げて調べた。' },
+    { en: 'You might be reading into her silence too much.', ja: '彼女の沈黙を深読みしすぎているのかもしれないよ。' },
+  ] },
+  { verb: 'send', particle: 'back', meaningJa: '送り返す、返品する、送還する', examples: [
+    { en: 'I sent back the shoes because they were too small.', ja: '小さすぎたので靴を返品した。' },
+    { en: 'The soup was cold, so she sent it back.', ja: 'スープが冷めていたので、彼女は作り直してもらった。' },
+    { en: 'He was sent back to his home country last year.', ja: '彼は昨年、母国に送還された。' },
+  ] },
+  { verb: 'start', particle: 'off', meaningJa: '（〜から）始める・手始めに、出発する', examples: [
+    { en: "Let's start off with a quick introduction.", ja: 'まずは簡単な自己紹介から始めましょう。' },
+    { en: 'I usually start off my day with a cup of tea.', ja: '私はたいてい一杯の紅茶で一日を始める。' },
+    { en: 'We started off early to avoid the traffic.', ja: '渋滞を避けるために私たちは早めに出発した。' },
+  ] },
+  { verb: 'swap', particle: 'out', meaningJa: '（別のものと）取り替える', examples: [
+    { en: 'You can swap out the butter for olive oil.', ja: 'バターはオリーブオイルに取り替えてもいい。' },
+    { en: 'I swapped out the old battery for a new one.', ja: '古い電池を新しいものに取り替えた。' },
+    { en: 'The coach swapped out two players at halftime.', ja: '監督はハーフタイムに選手を二人交代させた。' },
+  ] },
+  { verb: 'walk', particle: 'away', meaningJa: '立ち去る、（関係・責任などから）手を引く', examples: [
+    { en: 'She just turned and walked away without a word.', ja: '彼女は何も言わずに背を向けて立ち去った。' },
+    { en: "Don't walk away while I'm talking to you.", ja: '話している最中に立ち去らないで。' },
+    { en: 'It was hard to walk away from such a good job.', ja: 'あんなに良い仕事から手を引くのはつらかった。' },
+  ] },
 ];

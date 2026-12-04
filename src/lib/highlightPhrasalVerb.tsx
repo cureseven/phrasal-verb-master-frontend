@@ -1,13 +1,19 @@
 import { ReactNode } from 'react';
 
 // 例文中の動詞の活用形は不規則動詞が多いため、辞書に無いものは規則活用のルールで生成する。
+// cover / open は規則活用だが、短い語の子音を重ねるルール（drop → dropped）に誤って当たるため辞書に入れている。
 const IRREGULAR_VERBS: Record<string, string[]> = {
+  be: ['be', 'is', 'am', 'are', 'was', 'were', 'been', 'being'],
+  beat: ['beat', 'beats', 'beaten', 'beating'],
   break: ['break', 'breaks', 'broke', 'broken', 'breaking'],
   bring: ['bring', 'brings', 'brought', 'bringing'],
+  buy: ['buy', 'buys', 'bought', 'buying'],
   catch: ['catch', 'catches', 'caught', 'catching'],
   come: ['come', 'comes', 'came', 'coming'],
+  cover: ['cover', 'covers', 'covered', 'covering'],
   fall: ['fall', 'falls', 'fell', 'fallen', 'falling'],
   find: ['find', 'finds', 'found', 'finding'],
+  fit: ['fit', 'fits', 'fitted', 'fitting'],
   get: ['get', 'gets', 'got', 'gotten', 'getting'],
   give: ['give', 'gives', 'gave', 'given', 'giving'],
   go: ['go', 'goes', 'went', 'gone', 'going'],
@@ -16,13 +22,18 @@ const IRREGULAR_VERBS: Record<string, string[]> = {
   hear: ['hear', 'hears', 'heard', 'hearing'],
   hold: ['hold', 'holds', 'held', 'holding'],
   keep: ['keep', 'keeps', 'kept', 'keeping'],
+  lay: ['lay', 'lays', 'laid', 'laying'],
   leave: ['leave', 'leaves', 'left', 'leaving'],
   let: ['let', 'lets', 'letting'],
+  lie: ['lie', 'lies', 'lay', 'lain', 'lying'],
   make: ['make', 'makes', 'made', 'making'],
+  open: ['open', 'opens', 'opened', 'opening'],
   pay: ['pay', 'pays', 'paid', 'paying'],
   put: ['put', 'puts', 'putting'],
+  read: ['read', 'reads', 'reading'],
   run: ['run', 'runs', 'ran', 'running'],
   see: ['see', 'sees', 'saw', 'seen', 'seeing'],
+  send: ['send', 'sends', 'sent', 'sending'],
   set: ['set', 'sets', 'setting'],
   show: ['show', 'shows', 'showed', 'shown', 'showing'],
   shut: ['shut', 'shuts', 'shutting'],
